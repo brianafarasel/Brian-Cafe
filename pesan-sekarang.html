@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>CAFE BRIAN - Pesan Sekarang</title>
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/font-awesome.css">
+    <link rel="stylesheet" href="assets/css/templatemo-klassy-cafe.css">
+    
+    <style>
+        .pesan-banner {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('assets/images/slide-01.jpg') center/cover no-repeat;
+            height: 320px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .form-card {
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header-area header-sticky">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <nav class="main-nav">
+                        <a href="index.html" class="logo">
+                            <i class="fa fa-mug-hot fa-2x" style="color:#D97706;"></i>
+                            <span style="font-size:28px;font-weight:700;color:#4A2F1F;">CAFE BRIAN</span>
+                        </a>
+                        <ul class="nav">
+                            <li><a href="index.html">Beranda</a></li>
+                            <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                            <li><a href="menu.html">Menu</a></li>
+                            <li><a href="barista.html">Barista</a></li>
+                            <li><a href="pesan-sekarang.html" class="active">Pesan Sekarang</a></li>
+                            <li><a href="riwayat-pesanan.html">Riwayat Pesanan</a></li>
+                        </ul>
+                        <a class="menu-trigger"><span>Menu</span></a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner Gambar Lokal -->
+    <div class="pesan-banner">
+        <div>
+            <h2 class="display-4 fw-bold">Pesan Kopi Favoritmu</h2>
+            <p class="lead">Kami siap melayani dengan cepat dan penuh kehangatan</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 offset-lg-3">
+                    <div class="form-card p-5 bg-white">
+                        <h4 class="text-center mb-4">Form Pemesanan</h4>
+                        
+                        <form id="pesanForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <input type="text" class="form-control" id="nama" placeholder="Nama Lengkap *" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <input type="tel" class="form-control" id="whatsapp" placeholder="Nomor WhatsApp *" required>
+                                </div>
+                                
+                                <div class="col-12 mb-3">
+                                    <select class="form-control" id="menu" required>
+                                        <option value="">Pilih Menu</option>
+                                        <option value="Signature Latte">Signature Latte - Rp 28.000</option>
+                                        <option value="Cold Brew Special">Cold Brew Special - Rp 25.000</option>
+                                        <option value="Cappuccino Klasik">Cappuccino Klasik - Rp 22.000</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="col-12 mb-3">
+                                    <input type="number" class="form-control" id="jumlah" placeholder="Jumlah Pesanan" min="1" value="1" required>
+                                </div>
+                                
+                                <div class="col-12 mb-4">
+                                    <textarea class="form-control" id="catatan" rows="4" placeholder="Catatan Tambahan (contoh: tanpa gula, extra ice, dll)"></textarea>
+                                </div>
+                                
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-warning btn-block text-white py-3 fw-bold">
+                                        Kirim Pesanan
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.getElementById("pesanForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            alert("✅ Pesanan berhasil dikirim!\n\nKami akan segera menghubungi Anda melalui WhatsApp.");
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>

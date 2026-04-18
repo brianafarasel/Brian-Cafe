@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>CAFE BRIAN - Beranda</title>
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/font-awesome.css">
+    <link rel="stylesheet" href="assets/css/templatemo-klassy-cafe.css">
+    <link rel="stylesheet" href="assets/css/owl-carousel.css">
+    <style>
+        .hero-text { color: #4A2F1F; font-weight: 700; }
+    </style>
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="jumper"><div></div><div></div><div></div></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header-area header-sticky">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <nav class="main-nav">
+                        <a href="index.html" class="logo">
+                            <i class="fa fa-mug-hot fa-2x" style="color:#D97706;"></i>
+                            <span style="font-size:28px;font-weight:700;color:#4A2F1F;">CAFE BRIAN</span>
+                        </a>
+                        <ul class="nav">
+                            <li><a href="index.html" class="active">Beranda</a></li>
+                            <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                            <li><a href="menu.html">Menu</a></li>
+                            <li><a href="barista.html">Barista</a></li>
+                            <li><a href="pesan-sekarang.html">Pesan Sekarang</a></li>
+                            <li><a href="riwayat-pesanan.html">Riwayat Pesanan</a></li>
+                        </ul>
+                        <a class="menu-trigger"><span>Menu</span></a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <div id="top">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="left-content">
+                        <div class="inner-content">
+                            <h4 class="hero-text">CAFE BRIAN</h4>
+                            <h6>SECANGKIR CERITA, RASA YANG TAK TERLUPAKAN</h6>
+                            <div class="main-white-button">
+                                <a href="pesan-sekarang.html">Pesan Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="main-banner header-text">
+                        <div class="Modern-Slider owl-carousel owl-theme">
+                            <div class="item"><div class="img-fill"><img src="assets/images/slide-01.jpg" alt="Cafe Brian"></div></div>
+                            <div class="item"><div class="img-fill"><img src="assets/images/slide-02.jpg" alt="Cafe Brian"></div></div>
+                            <div class="item"><div class="img-fill"><img src="assets/images/slide-03.jpg" alt="Cafe Brian"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/jquery-2.1.0.min.js"></script>
+    <script src="assets/js/owl-carousel.js"></script>
+    <script>
+        $(document).ready(function(){
+            $(".Modern-Slider").owlCarousel({
+                items:1, loop:true, autoplay:true, autoplayTimeout:5000, nav:false, dots:true
+            });
+        });
+        window.addEventListener('load', function(){
+            document.getElementById("preloader").style.display = "none";
+        });
+    </script>
+</body>
+</html>

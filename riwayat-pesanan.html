@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>CAFE BRIAN - Riwayat Pesanan</title>
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/font-awesome.css">
+    <link rel="stylesheet" href="assets/css/templatemo-klassy-cafe.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header-area header-sticky">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <nav class="main-nav">
+                        <a href="index.html" class="logo">
+                            <i class="fa fa-mug-hot fa-2x" style="color:#D97706;"></i>
+                            <span style="font-size:28px;font-weight:700;color:#4A2F1F;">CAFE BRIAN</span>
+                        </a>
+                        <ul class="nav">
+                            <li><a href="index.html">Beranda</a></li>
+                            <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                            <li><a href="menu.html">Menu</a></li>
+                            <li><a href="barista.html">Barista</a></li>
+                            <li><a href="pesan-sekarang.html">Pesan Sekarang</a></li>
+                            <li><a href="riwayat-pesanan.html" class="active">Riwayat Pesanan</a></li>
+                        </ul>
+                        <a class="menu-trigger"><span>Menu</span></a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="section" style="padding-top: 100px;">
+        <div class="container">
+            <h2 class="text-center mb-5">Riwayat Pesanan Pelanggan</h2>
+            
+            <div class="row">
+                <div class="col-lg-12">
+                    <table class="table table-bordered table-hover" id="tabelPesanan">
+                        <thead class="table-warning">
+                            <tr>
+                                <th>No</th>
+                                <th>Nama</th>
+                                <th>WhatsApp</th>
+                                <th>Menu</th>
+                                <th>Jumlah</th>
+                                <th>Catatan</th>
+                                <th>Tanggal</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Data akan ditambah lewat JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        let pesananList = [];
+
+        // Contoh data awal
+        pesananList.push({
+            nama: "Andi Saputra",
+            whatsapp: "081234567890",
+            menu: "Signature Latte",
+            jumlah: 2,
+            catatan: "Pakai gula sedikit",
+            tanggal: "18 April 2026"
+        });
+
+        function tampilkanTabel() {
+            const tbody = document.querySelector("#tabelPesanan tbody");
+            tbody.innerHTML = "";
+            pesananList.forEach((item, index) => {
+                const row = `<tr>
+                    <td>${index+1}</td>
+                    <td>${item.nama}</td>
+                    <td>${item.whatsapp}</td>
+                    <td>${item.menu}</td>
+                    <td>${item.jumlah}</td>
+                    <td>${item.catatan}</td>
+                    <td>${item.tanggal}</td>
+                </tr>`;
+                tbody.innerHTML += row;
+            });
+        }
+
+        window.onload = tampilkanTabel;
+    </script>
+</body>
+</html>
